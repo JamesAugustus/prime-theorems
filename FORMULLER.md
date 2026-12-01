@@ -110,7 +110,7 @@ y_(n+1) = 11_(x_(n+1))                                    (y_n ≥ 3)
 - `x_n`  altındaki zemin, y_n − 1
 - `z_(n+1)`  plato, sonraki asala boşluğun yarısı
 
-**(10)**  [T3b]  okunan kaynaklarda bulunmadı, bilinen olabilir. Klasik karşılığı Wilson
+**(10)**  [T3b]  okunan kaynaklarda bulunmadı, bilinen olabilir. Klasik karşılığı Wilson, en yakın akrabaları Babbage ile Mann ve Shanks'in binom ölçütleri
 
 ```
 χ(n) = [ n ∤ Π_(k=1)^(n−1) C(k, ⌊k/2⌋) ]

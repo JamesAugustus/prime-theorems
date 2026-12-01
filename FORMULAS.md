@@ -110,7 +110,7 @@ y_(n+1) = 11_(x_(n+1))                                    (y_n ≥ 3)
 - `x_n`  the floor under it, y_n − 1
 - `z_(n+1)`  the plateau, half the gap to the next prime
 
-**(10)**  [T3b]  not found in the sources read, may be known. The classical counterpart is Wilson
+**(10)**  [T3b]  not found in the sources read, may be known. The classical counterpart is Wilson, the nearest relatives are the binomial criteria of Babbage and of Mann and Shanks
 
 ```
 χ(n) = [ n ∤ Π_(k=1)^(n−1) C(k, ⌊k/2⌋) ]
