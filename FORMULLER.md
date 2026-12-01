@@ -176,7 +176,7 @@ a = 8,  d = N'nin sekizlik haneleri       ⇒   r_q = 0  ⇔  q | N
 
 - `r_q`  q kanalının sayacı, yalnız toplama ve geri alma
 - `Open`  hiçbir kanal sıfırda değilken 1, Gate'in tersi
-- `a = 1, d = 2`  k tek sayılar üstünde yürür, kanallar makinenin bulduğu q² ≤ k asallardır, her bulunan asal kendi kanalını ekler, açık kapılar tek asalları sayar (10⁵'e kadar ölçüldü)
+- `a = 1, d = 2`  k tek sayılar üstünde yürür, kanallar makinenin bulduğu q² ≤ k asallardır, her bulunan q asalı kendi kanalını ekler, kanal k = q²'de r_q = 0 ile katılır, açık kapılar tek asalları sayar (10⁵'e kadar ölçüldü)
 - `a = 8, d = digit`  N kanallardan hane hane akar, sıfırdaki kanal çarpandır (Resolver)
 
 ---
@@ -248,7 +248,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `⌈ … ⌉`  dişli M_p'yi bölüyorsa 0, yoksa 1
 - `K`  bir eksik durur, sonraki dişli M_p'nin kendisi olurdu. Terim sayısı 2^p/(2p) gibi büyür, bu bir tanımdır, hızlı bir sınama değil
 
-**(22)**  [T15]  bilinen, GIMPS'in adımları, aynı sırayla (üs eleği, deneme çarpanı, Lucas–Lehmer), tek formül olarak
+**(22)**  [T15]  bilinen, GIMPS'in klasik düzeni (üs eleği, deneme çarpanı, Lucas–Lehmer), tek formül olarak. GIMPS bugün P−1 de koşar ve PRP ile sınar
 
 ```
 p_M,sonraki = min { c = p + δ,  δ ∈ ΔW_v(p),  δ > 0  |  Γ₁(c) · Γ₂(c) · Γ₃(c) = 1 }

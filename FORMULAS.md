@@ -176,7 +176,7 @@ a = 8,  d = octal digits of N      ⇒   r_q = 0  ⇔  q | N
 
 - `r_q`  the counter of channel q, only addition and taking back
 - `Open`  1 when no channel is at zero, the opposite of Gate
-- `a = 1, d = 2`  k runs over the odd numbers, the channels are the primes the machine has found with q² ≤ k, each found prime adds its own channel, the open gates count the odd primes (measured to 10⁵)
+- `a = 1, d = 2`  k runs over the odd numbers, the channels are the primes the machine has found with q² ≤ k, each found prime q adds its own channel, which joins at k = q² with r_q = 0, the open gates count the odd primes (measured to 10⁵)
 - `a = 8, d = digit`  N flows through the channels digit by digit, a channel at zero is a factor (Resolver)
 
 ---
@@ -248,7 +248,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `⌈ … ⌉`  0 if the gear divides M_p, 1 otherwise
 - `K`  stops one short, the next gear would be M_p itself. The number of terms grows like 2^p/(2p), this is a definition, not a fast test
 
-**(22)**  [T15]  known, the steps of GIMPS in the same order (exponent sieve, trial factoring, Lucas–Lehmer), written as one formula
+**(22)**  [T15]  known, the classical order of GIMPS (exponent sieve, trial factoring, Lucas–Lehmer) written as one formula. Today GIMPS also runs P−1 and tests with PRP
 
 ```
 p_M,next = min { c = p + δ,  δ ∈ ΔW_v(p),  δ > 0  |  Γ₁(c) · Γ₂(c) · Γ₃(c) = 1 }
