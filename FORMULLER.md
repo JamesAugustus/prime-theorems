@@ -2,9 +2,9 @@
 
 James Augustus · ORCID 0009-0002-7286-7730
 
-Yalnız tutan formüller. Her birinin altında her terimin ne olduğu ve ne yaptığı. Köşeli parantezde onu kanıtlayan ifade.
+Yalnız tutan formüller. Her formülün altında terimleri ve ne yaptıkları. Köşeli parantez, kanıtı ve sınamaları olan ifadeyi gösterir. Sezgisel tahminler işaretlidir. Formüllerin çoğu bilinen sonuçların (deneme bölmesi, Euler, Lucas–Lehmer, Willans türü formüller) dişli ve kapı diliyle yeniden yazılışıdır. Hesap olarak deneme bölmesinden hızlı değildir.
 
-Yazım. 11_x = x + 1. M_p = 2^p − 1. [x] = 1 eğer x doğruysa, yoksa 0.
+Yazım. Alt indisli bir hane dizisi o tabanda okunur, d…d_x, yani 11_x = x + 1 ve 111_x = x² + x + 1. M_p = 2^p − 1. [x] = 1 eğer x doğruysa, yoksa 0. Gate(k) = 1 eğer k bir kopyaysa (bir dişli sıfırda), k asalsa 0. Open = 1 − Gate.
 
 ---
 
@@ -35,15 +35,17 @@ g ≥ 2,  g | A,  g | B   ⇒   A + B − 1 ≡ −1 (mod g)
 11a² + a = [11] 1 0 _a,      a + a/(a² + a) = 111_a / 11_a
 ```
 
-- `[11] 1 0 _a`  a tabanında yazılış, Horner ile haneler (üsler 2 1 0), köşeli parantez tek hane
-- `111_a / 11_a`  bir kat üstteki blok bölü alttaki blok
+- `11a²`  on bir kere a²
+- `[11] 1 0 _a`  a tabanında okunan [11], 1, 0 haneleri (Horner, üsler 2 1 0), [11] değeri on bir olan tek hane
+- `111_a / 11_a`  (a² + a + 1)/(a + 1), bir kat üstteki blok bölü alttaki blok
 
-**(4)**  [T7]
+**(4)**  [T7, SEZGİSEL]
 
 ```
 P( A + B − 1 prime ) ≈ Π_(p | A, p | B) p/(p − 1) · 1/ln(A + B − 1)
 ```
 
+- `≈`  sezgisel tahmin, ölçüldü (kat 2, 6, 30, 210 için 1,99, 3,00, 3,75, 4,37), kanıt değil
 - `1/ln(A + B − 1)`  o büyüklükteki sıradan bir sayının şansı
 - `Π p/(p − 1)`  (2)'nin attığı dişlilerden gelen kazanç
 
@@ -72,7 +74,7 @@ n even:   #{ n = u + v : 11_u, 11_v prime }  =  #{ n + 2 = a + b : a, b prime }
 **(7)**  [T1]
 
 ```
-k odd ≥ 3:   Gate(k) = 0   ⇔   k prime,      Gate(k) = 1 − Π_(G prime, G² ≤ k) ⌈ (k mod G)/G ⌉
+k ≥ 2:   Gate(k) = 0   ⇔   k prime,      Gate(k) = 1 − Π_(G prime, G² ≤ k) ⌈ (k mod G)/G ⌉
 ```
 
 - `Gate(k)`  k'daki kapı, k'da bir dişli sıfırdaysa 1 (k bir kopya), hiçbiri değilse 0 (k asal)
@@ -82,7 +84,7 @@ k odd ≥ 3:   Gate(k) = 0   ⇔   k prime,      Gate(k) = 1 − Π_(G prime, G�
 **(8)**  [T3]
 
 ```
-next(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) Gate(p + 2j)
+next(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) Gate(p + 2j)      (p odd prime)
 ```
 
 - `p + 2j`  p'den sonraki tek adaylar
@@ -93,7 +95,7 @@ next(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) Gate(p + 2j)
 **(9)**  [T3]
 
 ```
-z_(n+1) = 1 + Σ_(m=1)^(x_n − 1) Π_(j=1)^(m) Gate(x_n + 2j + 1),    x_(n+1) = x_n + 2 z_(n+1),    y_(n+1) = 11_(x_(n+1))
+z_(n+1) = 1 + Σ_(m=1)^(x_n − 1) Π_(j=1)^(m) Gate(x_n + 2j + 1),    x_(n+1) = x_n + 2 z_(n+1),    y_(n+1) = 11_(x_(n+1))      (y_n odd primes)
 ```
 
 - `y_n`  n'inci asal
@@ -123,7 +125,7 @@ y_n = 1 + Σ_(k ≥ 1) [ Σ_(i=2)^(k) (1 − Gate(i)) < n ]
 **(12)**  [T12]
 
 ```
-next(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) ( 1 − Π_(k=1)^(⌊(√(p+2j) − 1)/2⌋) ⌈ ((p + 2j) mod (2k + 1)) / (2k + 1) ⌉ )
+next(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) ( 1 − Π_(k=1)^(⌊(√(p+2j) − 1)/2⌋) ⌈ ((p + 2j) mod (2k + 1)) / (2k + 1) ⌉ )      (p odd prime)
 ```
 
 - `2k + 1`  adayın köküne kadar tek çarklar 3, 5, 7, …
@@ -154,12 +156,12 @@ next(p) = p + min { δ ∈ ΔW_v(p) | Π_(q ∈ G_v, q ≤ √(p+δ)) ⌈ ((r_(q
 **(15)**  [T11]
 
 ```
-r ← a·r + d (mod q),    Gate = NOR_q (r = 0):    a = 1, d = 2  ⇒  Σ_(k ≤ x) Gate = π(x);    a = 8, d = octal digits of N  ⇒  r = 0 ⇔ q | N
+r_q ← a·r_q + d (mod q),    Open = NOR_q (r_q = 0) = 1 − Gate:    a = 1, d = 2, k odd  ⇒  Σ_(3 ≤ k ≤ x) Open(k) = π(x) − 1;    a = 8, d = octal digits of N  ⇒  r_q = 0 ⇔ q | N
 ```
 
-- `r`  q kanalının sayacı
-- `NOR`  hiçbir kanal sıfırda değilken açılır
-- `a = 1, d = 2`  sayı akar, makine asal sayar
+- `r_q`  q kanalının sayacı
+- `Open`  hiçbir kanal sıfırda değilken 1, Gate'in tersi
+- `a = 1, d = 2`  k tek sayılar üstünde yürür, kanallar makinenin bulduğu q² ≤ k asallardır, her bulunan asal kendi kanalını ekler, açık kapılar tek asalları sayar (10⁵'e kadar ölçüldü)
 - `a = 8, d = digit`  N kanallardan akar, sıfırdaki kanal çarpandır (Resolver)
 
 ---
@@ -169,7 +171,7 @@ r ← a·r + d (mod q),    Gate = NOR_q (r = 0):    a = 1, d = 2  ⇒  Σ_(k ≤
 **(16)**  [T13]
 
 ```
-q prime,  q | M_p   ⇒   q = 11_(2kp),   q ≡ ±1 (mod 8),   k mod 4 ∈ {0, −p mod 4}
+q prime,  q | M_p   ⇒   q = 11_(2kp),   q ≡ ±1 (mod 8),   k mod 4 ∈ {0, −p mod 4}      (p odd prime)
 ```
 
 - `M_p`  2^p − 1
@@ -190,12 +192,12 @@ Fold(x) = (x ≫ p) + (x ∧ M_p),    S_0 = 4,    S_(i+1) = Fold⁽²⁾(S_i² �
 **(18)**  [T13, T14]
 
 ```
-M_p prime   ⇔   Fold(S_(p−2)) = M_p   ⇔   S_(p−3) ≡ ±2^((p+1)/2) (mod M_p)
+M_p prime   ⇔   Fold(S_(p−2)) = M_p   ⇔   S_(p−3) ≡ ±2^((p+1)/2) (mod M_p)      (p odd prime)
 ```
 
 - `Fold(S_(p−2)) = M_p`  katlanmış sıfır, hepsi 1, hiçbir zaman 0 sözcüğü
 - `S_(p−3)`  sıfırdan bir adım önce, mühür
-- `±2^((p+1)/2)`  M_p asalken 2'nin iki karekökü
+- `±2^((p+1)/2)`  M_p asalken 2'nin iki karekökü, iki işaret de çıkar (3, 5, 13, 31, 61, 127 için +, 7, 17, 19, 89, 107, 521, 607 için −)
 
 **(19)**  [T14]
 
@@ -239,11 +241,13 @@ p_M,next = min { c = p + δ | δ ∈ ΔW_v(p),  Π_(q ∈ G_v, q ≤ √c) [ (r_
 **(23)**  [T15, T11]
 
 ```
-M_next(h, m) = argmin_(h′[11]^(m′)) { 3m′ + h′ > 3m + h  |  χ(3m′ + h′) · NOR_q [ Flow_q(h′, [11]^(m′)) = 0 ] · [ S_(3m′+h′−3) ≡ ±2^((3m′+h′+1)/2) (mod h′[11]^(m′)) ] = 1 }
+M_next(h, m) = argmin_(h′[11]^(m′)) { c = 3m′ + |h′| > 3m + |h|  |  χ(c) · NOR_q [ Flow_q(h′, [11]^(m′)) = 0 ] · [ S_(c−3) ≡ ±2^((c+1)/2) (mod h′[11]^(m′)) ] = 1 }
 ```
 
 - `h′[11]^(m′)`  yığın, M_c bir baş [0] ya da [1] ve m′ tane [11] bloğu olarak
-- `[0], [1], [11]`  sekizlikte 1, 3, 7, yani 1, 2, 3 bit
+- `[0], [1], [11]`  sekizlikte 1, 3, 7
+- `|h′|`  başın bit uzunluğu, [0] için 1, [1] için 2
+- `c`  üs, birlerin sayısı
 - `Flow_q`  yığını blok blok okuyan Resolver kanalı (15), r ← 8r + 7
 - `argmin`  yığının kendisini döndürür, sayı kurulmaz
 
@@ -254,16 +258,17 @@ M_next(h, m) = argmin_(h′[11]^(m′)) { 3m′ + h′ > 3m + h  |  χ(3m′ + h
 **(24)**  [T17]
 
 ```
-M_p = h·7^m  (octal, m sevens),    p = 3m + 1 + (m mod 2),    h = 1 (m even),  h = 3 (m odd)
+M_p = h[7]^m  (octal)  = (h + 1)·8^m − 1,    p = 3m + 1 + (m mod 2),    h = 1 (m even),  h = 3 (m odd)      (p prime ≥ 5)
 ```
 
-- `h·7^m`  baş hane ve yan yana m tane 7, üs değil
+- `h[7]^m`  baş hane h ve yan yana m tane 7
+- `(h + 1)·8^m − 1`  aynı sayının aritmetik yazılışı (5 ≤ p < 2000 her asalda sınandı)
 - `m mod 2`  baş hane m'nin teklik çiftliğiyle 1 ↔ 3 değişir
 
 **(25)**  [T17]
 
 ```
-p, 11_(2p) prime   ⇒   3·7^m  →  3·7^(11_(2m))
+p > 3,  p and 11_(2p) prime,  M_p = 3[7]^m   ⇒   M_(11_(2p)) = 3[7]^(11_(2m))
 ```
 
 - `11_(2p)`  ikiye katlayan dişli
@@ -272,7 +277,7 @@ p, 11_(2p) prime   ⇒   3·7^m  →  3·7^(11_(2m))
 **(26)**  [T17]
 
 ```
-p ≡ 3 (mod 4),  11_(2p) prime   ⇒   11_(2p) | M_p;        p ≡ 1 (mod 4),  11_(2p) prime   ⇒   2^p ≡ −1 (mod 11_(2p))
+p > 3 prime,  11_(2p) prime:    p ≡ 3 (mod 4)  ⇒  11_(2p) | M_p,    p ≡ 1 (mod 4)  ⇒  2^p ≡ −1 (mod 11_(2p))
 ```
 
 - `p ≡ 3 (mod 4)`  ikiye katlayan dişli sıfırda, M_p bileşik
@@ -294,7 +299,7 @@ p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i (m_0 + 1) − 1      (along a chain of p
 **(28)**  [Bow Draw]
 
 ```
-E(n, p) = Σ_(k=1)^(n) v_p( C(k, ⌊k/2⌋) ):    E(p − 1, p) = 0,    E(p, p) = 1,    E(n(p), p) = n(p)
+E(n, p) = Σ_(k=1)^(n) v_p( C(k, ⌊k/2⌋) ):    E(p − 1, p) = 0,    E(p, p) = 1,    E(n(p), p) = n(p)      (p prime)
 ```
 
 - `v_p`  p'nin kaç kez böldüğü
@@ -305,7 +310,7 @@ E(n, p) = Σ_(k=1)^(n) v_p( C(k, ⌊k/2⌋) ):    E(p − 1, p) = 0,    E(p, p) 
 **(29)**  [Bow Draw]
 
 ```
-n(p) = p³ + ( 4p² + (3 + ε)p + 3ε − 17 ) / 6,    ε = p mod 3      (p ≥ 5)
+n(p) = p³ + ( 4p² + (3 + ε)p + 3ε − 17 ) / 6,    ε = p mod 3      (p prime ≥ 5)
 ```
 
 - `n(p)`  p'nin okunun düştüğü yer
@@ -313,7 +318,7 @@ n(p) = p³ + ( 4p² + (3 + ε)p + 3ε − 17 ) / 6,    ε = p mod 3      (p ≥ 
 **(30)**  [Bow Draw]
 
 ```
-p = ⌊ ∛n(p) ⌋
+p = ⌊ ∛n(p) ⌋      (p prime ≥ 5)
 ```
 
 - `∛`  oktan asala dönüş yolu
@@ -321,7 +326,7 @@ p = ⌊ ∛n(p) ⌋
 **(31)**  [Bow Draw]
 
 ```
-n(M_p) = M_p³ + (2M_p² + 2M_p − 7)/3,        2^(3p) − n(M_p) = (7M_p² + 7M_p + 10)/3
+n(M_p) = M_p³ + (2M_p² + 2M_p − 7)/3,        2^(3p) − n(M_p) = (7M_p² + 7M_p + 10)/3      (p odd, the arrow of M_p when M_p is prime)
 ```
 
 - `2^(3p)`  (M_p + 1)³, bir sekizlik hane sınırı
