@@ -110,7 +110,7 @@ y_(n+1) = 11_(x_(n+1))                                    (y_n ≥ 3)
 - `x_n`  altındaki zemin, y_n − 1
 - `z_(n+1)`  plato, sonraki asala boşluğun yarısı
 
-**(10)**  [T3b]  okunan kaynaklarda bulunmadı, bilinen olabilir. Klasik karşılığı Wilson, en yakın akrabaları Babbage ile Mann ve Shanks'in binom ölçütleri  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/09_cekirdek_bicimi_TR.png)
+**(10)**  [T3b]  okunan kaynaklarda bulunmadı, bilinen olabilir. Klasik karşılığı Wilson, en yakın akrabaları Babbage ile Mann ve Shanks'in binom ölçütleri  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/09_cekirdek_bicimi.png)
 
 ```
 χ(n) = [ n ∤ Π_(k=1)^(n−1) C(k, ⌊k/2⌋) ]
@@ -131,7 +131,7 @@ y_n = 1 + Σ_(k ≥ 1) [ Σ_(i=2)^(k) (1 − Gate(i)) < n ]
 - `Σ_(i=2)^(k) (1 − Gate(i))`  k'ya kadarki asal sayısı
 - `[ … < n ]`  n'den az asal sayıldığı sürece 1
 
-**(12)**  [T12]  bilinen, tek kapalı formül olarak deneme bölmesi, Willans ailesi  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/05_sonraki_asal_kapali_TR.png)
+**(12)**  [T12]  bilinen, tek kapalı formül olarak deneme bölmesi, Willans ailesi  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/05_sonraki_asal_kapali.png)
 
 ```
 sonraki(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) ( 1 − Π_(k=1)^(K_j) ⌈ ((p + 2j) mod (2k + 1)) / (2k + 1) ⌉ )
@@ -165,7 +165,7 @@ sonraki(p) = p + min { δ ∈ ΔW_v(p),  δ > 0  |  Π_(q ∈ G_v, q ≤ √(p+�
 - `G_v`  dişliler, evrende olmayan asallar
 - `r_(q,0)`  q dişlisinin fazı, p'den bir kez okunur, sonra yalnız δ eklenir
 
-**(15)**  [T11]  iki makine için tek birim okunan kaynaklarda bulunmadı, bilinen olabilir. Dişliler ve tek algılayıcı Lehmer'in eleklerine uzanır  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/06_tek_sayac_iki_makine_TR.png)
+**(15)**  [T11]  iki makine için tek birim okunan kaynaklarda bulunmadı, bilinen olabilir. Dişliler ve tek algılayıcı Lehmer'in eleklerine uzanır  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/06_tek_sayac_iki_makine.png)
 
 ```
 r_q ← a·r_q + d (mod q)
@@ -226,7 +226,7 @@ P_k(S_m) ≡ S_(m+k) (mod M_p)
 - `P_k`  2^k dereceli tek polinomda paketlenmiş k krank adımı
 - `2^k`  sıfıra giden bütün geri yollar, k adım derinlikte
 
-**(20)**  [T13]  Pascal satırlarını hane olarak okumak klasik. N(p) ≥ p + 2 sınırı okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/07_eldesiz_pascal_TR.png)
+**(20)**  [T13]  Pascal satırlarını hane olarak okumak klasik. N(p) ≥ p + 2 sınırı okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/07_eldesiz_pascal.png)
 
 ```
 N(p) = max { n  |  C(n, ⌊n/2⌋) < M_p }
@@ -237,7 +237,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `base M_p`  eldesiz yazılan Pascal satırları
 - `N(p)`  hâlâ sığan son satır
 
-**(21)**  [T16]  bilinen, Euler'in bölen biçimi (16), tek kapalı sayaç olarak  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/03_phi11_TR.png)
+**(21)**  [T16]  bilinen, Euler'in bölen biçimi (16), tek kapalı sayaç olarak  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/03_phi11.png)
 
 ```
 Φ₁₁(p) = Π_(k=1)^(K) ⌈ (M_p mod 11_(2kp)) / 11_(2kp) ⌉,    K = (2^p − 2)/(2p) − 1
@@ -248,7 +248,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `⌈ … ⌉`  dişli M_p'yi bölüyorsa 0, yoksa 1
 - `K`  bir eksik durur, sonraki dişli M_p'nin kendisi olurdu. Terim sayısı 2^p/(2p) gibi büyür, bu bir tanımdır, hızlı bir sınama değil
 
-**(22)**  [T15]  bilinen, GIMPS'in klasik düzeni (üs eleği, deneme çarpanı, Lucas–Lehmer), tek formül olarak. GIMPS bugün P−1 de koşar ve PRP ile sınar  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/08_sonraki_mersenne_ussu_TR.png)
+**(22)**  [T15]  bilinen, GIMPS'in klasik düzeni (üs eleği, deneme çarpanı, Lucas–Lehmer), tek formül olarak. GIMPS bugün P−1 de koşar ve PRP ile sınar  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/08_sonraki_mersenne_ussu.png)
 
 ```
 p_M,sonraki = min { c = p + δ,  δ ∈ ΔW_v(p),  δ > 0  |  Γ₁(c) · Γ₂(c) · Γ₃(c) = 1 }
@@ -282,7 +282,7 @@ D(c) = { 11_(2kc) ≤ B  |  k ∈ {4j, 4j + (−c mod 4)},  k ≥ 1 }           
 
 ## 1-3-7
 
-**(24)**  [T17]  temel aritmetik  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_TR.png)
+**(24)**  [T17]  temel aritmetik  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/04_ikiye_katlayan_disli.png)
 
 ```
 M_p = h[7]^m  (sekizlik)  =  (h + 1)·8^m − 1
@@ -294,7 +294,7 @@ h = 1 (m çift),    h = 3 (m tek)            (p asal ≥ 5)
 - `(h + 1)·8^m − 1`  aynı sayının aritmetik yazılışı
 - `m mod 2`  baş hane m'nin teklik çiftliğiyle 1 ↔ 3 değişir, yani m tek başına p'yi taşır
 
-**(25)**  [T17]  temel aritmetik, 1-3-7 yazımıyla  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_TR.png)
+**(25)**  [T17]  temel aritmetik, 1-3-7 yazımıyla  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/04_ikiye_katlayan_disli.png)
 
 ```
 p > 3,  p ve 11_(2p) asal   ⇒   M_p = 3[7]^m   ve   M_(11_(2p)) = 3[7]^(11_(2m))
@@ -303,7 +303,7 @@ p > 3,  p ve 11_(2p) asal   ⇒   M_p = 3[7]^m   ve   M_(11_(2p)) = 3[7]^(11_(2m
 - `11_(2p)`  ikiye katlayan dişli, 2p + 1
 - `11_(2m)`  7'ler de aynı biçimde ikiye katlanır, baş hane 3 kalır
 
-**(26)**  [T17]  klasik, Euler, kanıtı Lagrange  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_TR.png)
+**(26)**  [T17]  klasik, Euler, kanıtı Lagrange  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/04_ikiye_katlayan_disli.png)
 
 ```
 p > 3,  p ve 11_(2p) asal
@@ -314,7 +314,7 @@ p ≡ 1 (mod 4)   ⇒   2^p ≡ −1 (mod 11_(2p))
 - `p ≡ 3 (mod 4)`  ikiye katlayan dişli sıfırda, M_p bileşik
 - `p ≡ 1 (mod 4)`  dişli −1'e düşer ve p'yi geçirir
 
-**(27)**  [T17]  klasik, birinci tür Cunningham zinciri, m de aynı kuralla  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_TR.png)
+**(27)**  [T17]  klasik, birinci tür Cunningham zinciri, m de aynı kuralla  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/04_ikiye_katlayan_disli.png)
 
 ```
 p_(i+1) = 11_(2p_i)  hepsi asal   ⇒   p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i (m_0 + 1) − 1
@@ -330,7 +330,7 @@ p_(i+1) = 11_(2p_i)  hepsi asal   ⇒   p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i 
 
 (28) … (31) için kanıt durumu. Doğuş E(p, p) = 1 tezde. Okun n(p)'ye düştüğü p ≥ 7 için bilgisayarla denetlenen polinom sertifikalarıyla, 2, 3, 5 için doğrudan kanıtlı. Okun yalnız bir kez düştüğü elle kanıtlı, henüz bağımsız bir okurdan geçmedi. (30) ve (31), (29)'dan tek satırda çıkar. Tam metin [bow-draw](https://github.com/JamesAugustus/bow-draw) içinde, DOI 10.5281/zenodo.24451375.
 
-**(28)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/01_bow_draw_TR.png)
+**(28)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/01_bow_draw.png)
 
 ```
 E(n, p) = Σ_(k=1)^(n) v_p( C(k, ⌊k/2⌋) )
@@ -343,7 +343,7 @@ E(n, p) = n   ⇔   n = n(p)            (n ≥ 1,  p asal)
 - `E(p, p) = 1`  asal kendi satırında tam 1 ile doğar
 - `E(n, p) = n`  ok, eldeler satırlara tam bir kez yetişir
 
-**(29)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/01_bow_draw_TR.png)
+**(29)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/01_bow_draw.png)
 
 ```
 n(p) = p³ + ( 4p² + (3 + ε)p + 3ε − 17 ) / 6,    ε = p mod 3            (p asal ≥ 5)
@@ -353,7 +353,7 @@ n(2) = 12,    n(3) = 33
 - `n(p)`  p'nin okunun düştüğü yer, küpün hemen ötesi
 - `ε`  1 ya da 2, p'nin 3'e bölümünden kalan
 
-**(30)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/01_bow_draw_TR.png)
+**(30)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/01_bow_draw.png)
 
 ```
 p = ⌊ ∛n(p) ⌋            (p asal)
@@ -361,7 +361,7 @@ p = ⌊ ∛n(p) ⌋            (p asal)
 
 - `∛`  oktan asala dönüş yolu
 
-**(31)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/02_mersenne_oku_TR.png)
+**(31)**  [Bow Draw]  okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/02_mersenne_oku.png)
 
 ```
 n(M_p) = M_p³ + ( 2M_p² + 2M_p − 7 ) / 3

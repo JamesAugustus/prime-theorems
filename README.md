@@ -8,7 +8,7 @@ This work builds on my thesis "Primes: the place the copies leave" ([doi:10.5281
 
 Türkçe [`FORMULLER.md`](FORMULLER.md) ve [`TEOREMLER.md`](TEOREMLER.md)
 
-[![Bow Draw, the arrow of a prime](https://raw.githubusercontent.com/JamesAugustus/prime-numbers/main/figures/cards/01_bow_draw_EN.png)](FORMULAS.md)
+[![Bow Draw, the arrow of a prime](https://raw.githubusercontent.com/JamesAugustus/prime-numbers/main/figures/cards/EN/01_bow_draw.png)](FORMULAS.md)
 
 ## Start here
 
@@ -16,6 +16,7 @@ Türkçe [`FORMULLER.md`](FORMULLER.md) ve [`TEOREMLER.md`](TEOREMLER.md)
 |---|---|
 | [`FORMULAS.md`](FORMULAS.md) | the 31 formulas, every term explained, with what is known and what is not |
 | [`THEOREMS.md`](THEOREMS.md) | T1 … T17, the statements with proofs and checks, ordered by support |
+| [`programs/`](programs/) | the programs behind every count, each one file, with what to expect |
 
 ## Contents
 
@@ -23,8 +24,10 @@ Türkçe [`FORMULLER.md`](FORMULLER.md) ve [`TEOREMLER.md`](TEOREMLER.md)
 |---|---|
 | `FORMULAS.md`, `FORMULLER.md` | the formulas alone, in English and in Turkish. Under each formula its terms and what they do, and whether the result is known |
 | `THEOREMS.md`, `TEOREMLER.md` | the theorems, in English and in Turkish, in four groups by how strongly they are supported |
+| `programs/` | 24 small programs, one for each count quoted in the theorems, with a table of how to run them |
 | `CITATION.cff` | how to cite this work |
-| `LICENSE` | Creative Commons Attribution 4.0 |
+| `LICENSE` | Creative Commons Attribution 4.0, for the text and the formulas |
+| `LICENSE-MIT` | MIT License, for the programs |
 
 ## Labels
 
@@ -32,11 +35,11 @@ Türkçe [`FORMULLER.md`](FORMULLER.md) ve [`TEOREMLER.md`](TEOREMLER.md)
 
 ## Pictures
 
-This repository holds text only. The pictures are links. The formula cards and the handwritten pages are kept in [prime-numbers](https://github.com/JamesAugustus/prime-numbers), under [`figures/cards`](https://github.com/JamesAugustus/prime-numbers/tree/main/figures/cards) and [`manuscripts`](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts). The thesis and the programs are there too. Bow Draw has its own page, [bow-draw](https://github.com/JamesAugustus/bow-draw).
+This repository holds text and programs. The pictures are links. The formula cards and the handwritten pages are kept in [prime-numbers](https://github.com/JamesAugustus/prime-numbers), under [`figures/cards`](https://github.com/JamesAugustus/prime-numbers/tree/main/figures/cards) and [`manuscripts`](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts). The thesis and the programs are there too. Bow Draw has its own page, [bow-draw](https://github.com/JamesAugustus/bow-draw).
 
 ## License
 
-Text and formulas are under the Creative Commons Attribution 4.0 International License (see `LICENSE`). Use them, keep the name. Copyright (c) 2026 James Augustus.
+Text and formulas are under the Creative Commons Attribution 4.0 International License (see `LICENSE`). Use them, keep the name. The programs in `programs/` are under the MIT License (see `LICENSE-MIT`). Copyright (c) 2026 James Augustus.
 
 ## Status
 
