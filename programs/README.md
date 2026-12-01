@@ -31,7 +31,7 @@ The programs behind the counts. Every number quoted as COUNT in the theorems and
 | [`bow_draw_geri.py`](bow_draw_geri.py) | (28) (29) (30) | the arrow lands at n(p), the cube root returns p, the arrow alone is no test | `python3 bow_draw_geri.py` | true for 17 982 primes below 200 000 |
 | [`bow_draw_mersenne_kup.py`](bow_draw_mersenne_kup.py) | (31) | the arrow of a Mersenne number lands just below 2^(3p) | `python3 bow_draw_mersenne_kup.py` | true for p = 3 … 127 and 521 |
 
-The long runs take minutes on 16 cores (`phi11_tum.c` with 36 takes about 40 seconds, the seal up to 25 000 about 3 minutes). The others finish in seconds.
+The long runs take minutes on 16 threads (`phi11_tum.c` with 36 takes about 40 seconds, the seal up to 25 000 about 3 minutes). The others finish in seconds.
 
 ## License
 
