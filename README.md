@@ -35,7 +35,7 @@ Türkçe [`FORMULLER.md`](FORMULLER.md) ve [`TEOREMLER.md`](TEOREMLER.md)
 
 ## Pictures
 
-This repository holds text and programs. The pictures are links. The formula cards and the handwritten pages are kept in [prime-numbers](https://github.com/JamesAugustus/prime-numbers), under [`figures/cards`](https://github.com/JamesAugustus/prime-numbers/tree/main/figures/cards) and [`manuscripts`](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts). The thesis and the programs are there too. Bow Draw has its own page, [bow-draw](https://github.com/JamesAugustus/bow-draw).
+This repository holds text and programs. The pictures are links. The formula cards and the handwritten pages are kept in [prime-numbers](https://github.com/JamesAugustus/prime-numbers), under [`figures/cards`](https://github.com/JamesAugustus/prime-numbers/tree/main/figures/cards) and [`manuscripts`](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts). The thesis and the programs are there too. Bow Draw has its own page, [bow-draw](https://github.com/JamesAugustus/bow-draw). The programs that count primes with gears, with my own method for the n-th prime, are in [prime-counting](https://github.com/JamesAugustus/prime-counting).
 
 ## License
 
