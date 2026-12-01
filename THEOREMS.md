@@ -7,7 +7,7 @@ Statements only, one after another. Labels follow the thesis.
 
 Notation. 11_x = x + 1 (the successor of x). a·b is a product, read as column a, level b. On the handwritten pages it is written a.b, so 5.1 there means 5 × 1, not five point one.
 
-Ordered by how strongly each statement is supported. The numbers T1 … T17 stay as they were, so references between theorems still hold.
+Ordered by how strongly each statement is supported. The numbers T1 … T17 stay as they were, so references between theorems still hold. The formulas alone, with every term explained, are in [FORMULAS.md](FORMULAS.md).
 
 | | theorem |
 |---|---|
@@ -26,7 +26,7 @@ No even n from 4 to 10⁷ is without such a split. Goldbach's conjecture has alr
 
 **T11. One channel, two machines.** PROOF (elementary) and COUNT
 A CTCPU channel r ← a·r + d (mod q), using only addition and taking back, with the gate NOR(r = 0) over all channels.
-With a = 1, d = 2 the number flows and the channels are the chain's own primes, the gate is open exactly at primes (T1) and Σ Gate = π(x).
+With a = 1, d = 2 the number flows and the channels are the chain's own primes, the gate is open exactly at the odd primes (T1), and the open gates up to x, together with the prime 2, count π(x).
 With a = 8, d = octal digit the channels flow over a fixed N, a channel at zero is a factor of N (Resolver).
 Measured 168 primes below 1000 in the first mode, and the factor 193 707 721 of 2^67 − 1 at the 10 749 691st channel in the second (1.87 s).
 The idea of gears and one detector goes back to Eratosthenes and to D. H. Lehmer's chain sieve (1926) and photoelectric sieve (1932). The form here, where the machine grows its own gears and shares one unit with the Resolver, was not found in the sources read. It may be known.
@@ -45,10 +45,10 @@ Checked against the known Mersenne exponents for all prime p from 3 to 640, no e
 3. Pascal rows without carries. In base b = M_p, (b + 1)^n = 2^(pn) has the digits C(n, 0), C(n, 1), …, C(n, n), exactly when n ≤ N(p) = max { n : C(n, ⌊n/2⌋) < 2^p − 1 }. Proof that N(p) ≥ p + 2 for every p ≥ 7: at p = 7, C(9, 4) = 126 < 127; by Pascal's identity C(n+1, k) = C(n, k) + C(n, k−1), the central coefficient at most doubles while the base becomes 2^(p+1) − 1 = 2(2^p − 1) + 1 > 2(2^p − 1), so C(p+3, ⌊(p+3)/2⌋) ≤ 2·C(p+2, ⌊(p+2)/2⌋) < 2^(p+1) − 1 by induction (boundary fails at p = 6 since C(8, 4) = 70 ≥ 63; N(3) = 4, N(5) = 6). Count: for every prime p with 7 ≤ p ≤ 20 000 (2 259 primes), N(p) − p − ½·log₂(πp/2) stays between −1.0 and 0.271 (attaining its maximum 2 − ½·log₂(7π/2) ≈ 0.2706 at the sole outlier p = 7, and remaining inside (−1.0, 0.006) with peak +0.00544 at p = 647 for all 7 < p ≤ 20 000); digits were checked directly for p ≤ 61.
 
 **T14. Bundled reverse Lucas–Lehmer gate and penultimate bit-shift seal.** PROOF and COUNT
-Let P_0(x) = x and P_k(x) = P_(k−1)(x² − 2) (mod M_p). For every m, P_k(S_m) ≡ S_(m+k) (mod M_p) (k-fold composition of S ↦ S² − 2), so [P_k(S_(p−2−k)) ≡ 0 (mod M_p)] is equivalent to the Lucas–Lehmer test. When M_p is prime and k ≤ p − 2, the roots of P_k modulo M_p are all 2^k backward preimages of 0, bundled into one polynomial of degree 2^k (measured degrees 2, 4, 8, 16, 32, 64; checked for 13 ≤ p ≤ 31, k = 1 … 5). Evaluating P_k at a point requires the same k squarings as stepping forward, while expanding P_k costs 2^k. The bundle is an algebraic notation, not a computational speed-up.
+For an odd prime p, let P_0(x) = x and P_k(x) = P_(k−1)(x² − 2) (mod M_p). For every m, P_k(S_m) ≡ S_(m+k) (mod M_p) (k-fold composition of S ↦ S² − 2), so [P_k(S_(p−2−k)) ≡ 0 (mod M_p)] is equivalent to the Lucas–Lehmer test. When M_p is prime and k ≤ p − 2, the roots of P_k modulo M_p are all 2^k backward preimages of 0, bundled into one polynomial of degree 2^k (measured degrees 2, 4, 8, 16, 32, 64; checked for 13 ≤ p ≤ 31, k = 1 … 5). Evaluating P_k at a point requires the same k squarings as stepping forward, while expanding P_k costs 2^k. The bundle is an algebraic notation, not a computational speed-up.
 For k = 1, the gate is S_(p−3)² ≡ 2 (mod M_p). Since 2^(p+1) ≡ 2 (mod M_p), when M_p is prime the two square roots of 2 are ±2^((p+1)/2), whereas when M_p is composite S_(p−2) ≢ 0 (mod M_p). Hence:
 M_p is prime ⇔ S_(p−3) ≡ ±2^((p+1)/2) (mod M_p).
-Checked for all prime exponents 3 ≤ p ≤ 640 with no errors. Measured signs in that range: + for p = 3, 5, 13, 31, 61, 127 and − for p = 7, 17, 19, 89, 107, 521, 607. Which sign occurs is a known and studied question about the penultimate Lucas–Lehmer term.
+Checked for all prime exponents 3 ≤ p ≤ 640 with no errors. Measured signs in that range: + for p = 3, 5, 13, 31, 61, 127 and − for p = 7, 17, 19, 89, 107, 521, 607. Which sign occurs is a known and studied question about the penultimate Lucas–Lehmer term, the Lehmer symbol (OEIS A123271). The tree of backward preimages of 0 under x ↦ x² − 2 over a Mersenne prime is Theorem 17 of Vasiga and Shallit, On the iteration of certain quadratic maps over GF(p) (Discrete Mathematics, 2004). What is written here is the same tree as one polynomial and the seal read from it.
 
 **T15. Consecutive Mersenne prime exponents, wheel-anchor jump.** PROOF (wheel sieve, T13, T14) and COUNT
 Let q_1 < q_2 < … be the primes, W_v = Π_(i=1)^v q_i the wheel modulus, G_v = {q_i : i > v} the gears (the primes not in the wheel), and ΔW_v(p) the ordered offsets δ > 0 from p to integers coprime to W_v. Starting from a known prime exponent p ≥ q_(v+1) with initial phases r_(q,0) = p mod q, with trial-factor bound B < 2^c − 1 (such as B = min(B_max, ⌊√(2^c − 1)⌋)):
@@ -70,9 +70,9 @@ It is a gate on p, not a fast test. A prime p can still give a composite 2^p −
 Checked against the known Mersenne exponents for every prime p from 3 to 31 with the full limit and from 3 to 61 with the root limit, no errors.
 
 **T17. The doubling gear in 1-3-7 form.** PROOF (Euler, quadratic character of 2) and COUNT
-Writing. For a prime p > 3, 2^p − 1 in octal is one head digit followed by m sevens, written h·7^m (here 7^m means m sevens side by side, not a power). p = 3m + 1 gives h = 1, p = 3m + 2 gives h = 3, and since p is odd, h = 1 exactly when m is even and h = 3 exactly when m is odd. So p = 3m + 1 + (m mod 2), and m alone carries p.
+Writing. For a prime p > 3, 2^p − 1 in octal is one head digit h followed by m sevens, written h[7]^m. As a number it is (h + 1)·8^m − 1. p = 3m + 1 gives h = 1, p = 3m + 2 gives h = 3, and since p is odd, h = 1 exactly when m is even and h = 3 exactly when m is odd. So p = 3m + 1 + (m mod 2), and m alone carries p.
 Statement. Let p > 3 be prime and let the doubling gear q = 11_(2p) = 2p + 1 be prime.
-1. p ≡ 2 (mod 3), so p = 3·7^m with m odd, and q = 3·7^(m′) with m′ = 11_(2m) = 2m + 1. The gear doubles p and the count of sevens in the same way, p → 11_(2p), m → 11_(2m), and the head stays 3.
+1. p ≡ 2 (mod 3), so 2^p − 1 = 3[7]^m with m odd, and 2^q − 1 = 3[7]^(m′) with m′ = 11_(2m) = 2m + 1. The gear doubles p and the count of sevens in the same way, p → 11_(2p), m → 11_(2m), and the head stays 3.
 2. If p ≡ 3 (mod 4), then q divides 2^p − 1 and 2^p − 1 is composite (the gear is at zero at k = 1).
 3. If p ≡ 1 (mod 4), then 2^p ≡ −1 (mod q) and q does not divide 2^p − 1.
 Proof. 1. If p ≡ 1 (mod 3) then 3 divides 2p + 1, so p ≡ 2 (mod 3). Then q = 2p + 1 = 6m + 5 = 3(2m + 1) + 2. 2. and 3. 2^p = 2^((q−1)/2) ≡ (2/q) (mod q). For p ≡ 3 (mod 4), q ≡ 7 (mod 8) and (2/q) = 1. For p ≡ 1 (mod 4), q ≡ 3 (mod 8) and (2/q) = −1.
@@ -138,4 +138,4 @@ Measured with 200 000 random pairs A, B below 10⁶, both multiples of the level
 
 ![a·b plane and the gate A + B − 1](https://raw.githubusercontent.com/JamesAugustus/prime-numbers/main/manuscripts/gate_plane.png)
 
-Handwritten pages and programs: [prime-numbers/manuscripts](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts).
+Handwritten pages and programs are in [prime-numbers/manuscripts](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts).

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Theorems: primes, gears and Mersenne numbers"
+authors:
+  - family-names: "Augustus"
+    given-names: "James"
+    orcid: "https://orcid.org/0009-0002-7286-7730"
+version: "1.0"
+date-released: 2026-12-01
+license: CC-BY-4.0
+references:
+  - type: article
+    title: "Primes: the place the copies leave"
+    authors:
+      - family-names: "Augustus"
+        given-names: "James"
+    doi: "10.5281/zenodo.24637346"
+  - type: article
+    title: "Bow Draw"
+    authors:
+      - family-names: "Augustus"
+        given-names: "James"
+    doi: "10.5281/zenodo.24451375"

@@ -7,7 +7,7 @@ Yalnız ifadeler, alt alta. Etiketler tezdeki gibi.
 
 Yazım. 11_x = x + 1 (x'in bir sonrakisi). a·b bir çarpımdır, a sütun, b kat. El yazması sayfalarda a.b diye yazılır, yani oradaki 5.1, 5 × 1 demektir, ondalık sayı değildir.
 
-Her ifadenin ne kadar güçlü desteklendiğine göre sıralı. T1 … T17 numaraları aynı kaldı, teoremler arası atıflar geçerli.
+Her ifadenin ne kadar güçlü desteklendiğine göre sıralı. T1 … T17 numaraları aynı kaldı, teoremler arası atıflar geçerli. Yalnız formüller, her terimin açıklamasıyla [FORMULLER.md](FORMULLER.md) içinde.
 
 | | teorem |
 |---|---|
@@ -26,7 +26,7 @@ Her ifadenin ne kadar güçlü desteklendiğine göre sıralı. T1 … T17 numar
 
 **T11. Tek kanal, iki makine.** PROOF (elementary) ve COUNT
 Bir CTCPU kanalı r ← a·r + d (mod q), yalnız toplama ve geri alma ile, bütün kanallar üstünde kapı NOR(r = 0).
-a = 1, d = 2 iken sayı akar ve kanallar zincirin kendi asallarıdır, kapı tam olarak asallarda açılır (T1) ve Σ Gate = π(x).
+a = 1, d = 2 iken sayı akar ve kanallar zincirin kendi asallarıdır, kapı tam olarak tek asallarda açılır (T1), x'e kadarki açık kapılar 2 ile birlikte π(x)'i sayar.
 a = 8, d = sekizlik hane iken kanallar sabit bir N üstünde akar, sıfırdaki kanal N'nin çarpanıdır (Resolver).
 Ölçüm ilk modda 1000'in altında 168 asal, ikinci modda 2^67 − 1'in 193 707 721 çarpanı 10 749 691. kanalda (1,87 sn).
 Dişliler ve tek algılayıcı fikri Eratosthenes'e ve D. H. Lehmer'in zincirli (1926) ve ışıklı (1932) elek makinelerine uzanır. Buradaki biçim, makinenin kendi dişlilerini üretmesi ve Resolver ile tek birimi paylaşması, okunan kaynaklarda bulunmadı. Bilinen olabilir.
@@ -45,10 +45,10 @@ M(p) = Π_(q = 2kp + 1, q ≡ ±1 (mod 8), q ≤ √M_p) [ 2^p mod q ≠ 1 ] · 
 3. Eldesiz Pascal satırları. b = M_p tabanında (b + 1)^n = 2^(pn)'in haneleri tam olarak n ≤ N(p) = max { n : C(n, ⌊n/2⌋) < 2^p − 1 } iken C(n, 0), C(n, 1), …, C(n, n)'dir. Her p ≥ 7 için N(p) ≥ p + 2 kanıtı: p = 7 için C(9, 4) = 126 < 127; Pascal özdeşliği C(n+1, k) = C(n, k) + C(n, k−1) gereği orta katsayı en çok iki katına çıkarken taban 2^(p+1) − 1 = 2(2^p − 1) + 1 > 2(2^p − 1) olur, dolayısıyla tümevarımla C(p+3, ⌊(p+3)/2⌋) ≤ 2·C(p+2, ⌊(p+2)/2⌋) < 2^(p+1) − 1 sağlanır (sınır p = 6'da C(8, 4) = 70 ≥ 63 ile bozulur; N(3) = 4, N(5) = 6). Sayım: 7 ≤ p ≤ 20 000 aralığındaki her asal p için (2 259 asal) N(p) − p − ½·log₂(πp/2) −1,0 ile 0,271 arasında kalır (en büyük değeri 2 − ½·log₂(7π/2) ≈ 0,2706'yı tek aykırı nokta olan p = 7'de alır; 7 < p ≤ 20 000 için (−1,0; 0,006) içinde kalır, tepe değeri p = 647'de +0,00544); haneler p ≤ 61 için doğrudan denetlendi.
 
 **T14. Paketlenmiş geri Lucas–Lehmer kapısı ve sondan bir önceki bit-kaydırma mührü.** PROOF ve COUNT
-P_0(x) = x ve P_k(x) = P_(k−1)(x² − 2) (mod M_p) olsun. Her m için P_k(S_m) ≡ S_(m+k) (mod M_p) (S ↦ S² − 2 adımının k kez bileşkesi), yani [P_k(S_(p−2−k)) ≡ 0 (mod M_p)] kapısı tam olarak Lucas–Lehmer testidir. M_p asalken ve k ≤ p − 2 için P_k'nin mod M_p kökleri 0'ın bütün 2^k geri öncülleridir ve 2^k dereceli tek bir polinomda toplanır (ölçülen dereceler 2, 4, 8, 16, 32, 64; 13 ≤ p ≤ 31, k = 1 … 5 için sınandı). P_k'yi bir noktada hesaplamak ileri gitmekle aynı k kare alma ister, P_k'yi açmak 2^k ister. Paket bir yazım biçimidir, hızlandırma değildir.
+Tek asal p için P_0(x) = x ve P_k(x) = P_(k−1)(x² − 2) (mod M_p) olsun. Her m için P_k(S_m) ≡ S_(m+k) (mod M_p) (S ↦ S² − 2 adımının k kez bileşkesi), yani [P_k(S_(p−2−k)) ≡ 0 (mod M_p)] kapısı tam olarak Lucas–Lehmer testidir. M_p asalken ve k ≤ p − 2 için P_k'nin mod M_p kökleri 0'ın bütün 2^k geri öncülleridir ve 2^k dereceli tek bir polinomda toplanır (ölçülen dereceler 2, 4, 8, 16, 32, 64; 13 ≤ p ≤ 31, k = 1 … 5 için sınandı). P_k'yi bir noktada hesaplamak ileri gitmekle aynı k kare alma ister, P_k'yi açmak 2^k ister. Paket bir yazım biçimidir, hızlandırma değildir.
 k = 1 için kapı S_(p−3)² ≡ 2 (mod M_p)'dir. 2^(p+1) ≡ 2 (mod M_p) olduğundan M_p asalken 2'nin iki karekökü ±2^((p+1)/2)'dir, M_p bileşikken S_(p−2) ≢ 0 (mod M_p)'dir. Bu yüzden:
 M_p asaldır ⇔ S_(p−3) ≡ ±2^((p+1)/2) (mod M_p).
-3'ten 640'a bütün asal p'lerde sınandı, yanlış yok. İşaretler ölçüldü: p = 3, 5, 13, 31, 61, 127 için +, p = 7, 17, 19, 89, 107, 521, 607 için −. Hangi işaretin çıktığı, sondan bir önceki Lucas–Lehmer terimi üstüne bilinen ve çalışılmış bir sorudur.
+3'ten 640'a bütün asal p'lerde sınandı, yanlış yok. İşaretler ölçüldü: p = 3, 5, 13, 31, 61, 127 için +, p = 7, 17, 19, 89, 107, 521, 607 için −. Hangi işaretin çıktığı, sondan bir önceki Lucas–Lehmer terimi üstüne bilinen ve çalışılmış bir sorudur, adı Lehmer simgesi (OEIS A123271). Bir Mersenne asalı üstünde x ↦ x² − 2 altında 0'ın geri öncüllerinin ağacı, Vasiga ve Shallit'in Teorem 17'sidir (On the iteration of certain quadratic maps over GF(p), Discrete Mathematics, 2004). Burada yazılan, aynı ağacın tek polinom hâli ve ondan okunan mühürdür.
 
 **T15. Ardışık Mersenne asal üsleri, evren çapası sıçraması.** PROOF (evren eleği, T13, T14) ve COUNT
 q_1 < q_2 < … asallar, W_v = Π_(i=1)^v q_i evren modülü, G_v = {q_i : i > v} dişliler (evrende olmayan asallar) ve ΔW_v(p), p'den başlayarak W_v ile aralarında asal tam sayılara giden sıralı δ > 0 uzaklıkları olsun. Bilinen bir asal üs p ≥ q_(v+1) ve başlangıç fazları r_(q,0) = p mod q ile, deneme sınırı B < 2^c − 1 (örneğin B = min(B_maks, ⌊√(2^c − 1)⌋)) altında:
@@ -70,9 +70,9 @@ p üstünde bir kapıdır, hızlı bir sınama değildir. Asal bir p yine de bil
 3'ten 31'e her asal p için tam sınırla, 3'ten 61'e her asal p için kök sınırıyla bilinen Mersenne üslerine karşı sınandı, yanlış yok.
 
 **T17. 1-3-7 yazımında ikiye katlayan dişli.** PROOF (Euler, 2'nin karesel karakteri) ve COUNT
-Yazım. p > 3 asal için 2^p − 1 sekizlikte bir baş hane ve ardından m tane 7'dir, h·7^m diye yazılır (burada 7^m üs değil, yan yana m tane 7 demektir). p = 3m + 1 ise h = 1, p = 3m + 2 ise h = 3. p tek olduğu için h = 1 tam olarak m çiftken, h = 3 tam olarak m tekken olur. Yani p = 3m + 1 + (m mod 2), m tek başına p'yi taşır.
+Yazım. p > 3 asal için 2^p − 1 sekizlikte bir baş hane h ve ardından m tane 7'dir, h[7]^m diye yazılır. Sayı olarak (h + 1)·8^m − 1'dir. p = 3m + 1 ise h = 1, p = 3m + 2 ise h = 3. p tek olduğu için h = 1 tam olarak m çiftken, h = 3 tam olarak m tekken olur. Yani p = 3m + 1 + (m mod 2), m tek başına p'yi taşır.
 İfade. p > 3 asal ve ikiye katlayan dişli q = 11_(2p) = 2p + 1 asal olsun.
-1. p ≡ 2 (mod 3), yani p = 3·7^m, m tek, ve q = 3·7^(m′), m′ = 11_(2m) = 2m + 1. Dişli p'yi ve 7'lerin sayısını aynı biçimde büyütür, p → 11_(2p), m → 11_(2m), baş hane 3 kalır.
+1. p ≡ 2 (mod 3), yani 2^p − 1 = 3[7]^m, m tek, ve 2^q − 1 = 3[7]^(m′), m′ = 11_(2m) = 2m + 1. Dişli p'yi ve 7'lerin sayısını aynı biçimde büyütür, p → 11_(2p), m → 11_(2m), baş hane 3 kalır.
 2. p ≡ 3 (mod 4) ise q, 2^p − 1'i böler ve 2^p − 1 bileşiktir (dişli k = 1'de sıfırdadır).
 3. p ≡ 1 (mod 4) ise 2^p ≡ −1 (mod q) ve q, 2^p − 1'i bölmez.
 Kanıt. 1. p ≡ 1 (mod 3) olsaydı 3, 2p + 1'i bölerdi, bu yüzden p ≡ 2 (mod 3). O zaman q = 2p + 1 = 6m + 5 = 3(2m + 1) + 2. 2. ve 3. 2^p = 2^((q−1)/2) ≡ (2/q) (mod q). p ≡ 3 (mod 4) iken q ≡ 7 (mod 8) ve (2/q) = 1. p ≡ 1 (mod 4) iken q ≡ 3 (mod 8) ve (2/q) = −1.
@@ -138,4 +138,4 @@ A ile B'nin ortak asalları p ise A + B − 1'in asal olma şansı, aynı büyü
 
 ![a·b düzlemi ve kapı A + B − 1](https://raw.githubusercontent.com/JamesAugustus/prime-numbers/main/manuscripts/gate_plane.png)
 
-El yazması sayfalar ve programlar için [prime-numbers/manuscripts](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts).
+El yazması sayfalar ve programlar [prime-numbers/manuscripts](https://github.com/JamesAugustus/prime-numbers/tree/main/manuscripts) içinde.

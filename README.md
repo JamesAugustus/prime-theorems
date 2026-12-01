@@ -2,15 +2,19 @@
 
 James Augustus · ORCID 0009-0002-7286-7730
 
-Statements on primes, gears and Mersenne numbers, one after another, ordered by how strongly each is supported.
+Formulas and theorems on primes, gears and Mersenne numbers. Only what holds. Every statement is proved or marked, and every count names its range.
 
-- [FORMULAS.md](FORMULAS.md), only the formulas, each term explained
-- [FORMULLER.md](FORMULLER.md), yalnız formüller, her terim açıklamalı
-- [THEOREMS.md](THEOREMS.md), English
-- [TEOREMLER.md](TEOREMLER.md), Türkçe
+| file | what it is |
+|---|---|
+| [FORMULAS.md](FORMULAS.md) | the 31 formulas, every term explained, with what is known and what is not |
+| [FORMULLER.md](FORMULLER.md) | the same in Turkish |
+| [THEOREMS.md](THEOREMS.md) | T1 … T17, statements with proofs and checks, ordered by support |
+| [TEOREMLER.md](TEOREMLER.md) | the same in Turkish |
 
 Labels. **PROOF** proven. **PROOF (elementary)** proven in a line of basic arithmetic. **CLASSICAL** known result, written in this language. **COUNT** checked by computer in the given range, not a proof.
 
-The thesis, the programs and the handwritten pages are in [prime-numbers](https://github.com/JamesAugustus/prime-numbers).
+What is known and what is not. Most statements restate known results (trial division, Euler, Lucas–Lehmer, Willans type formulas) in one language of gears, gates and counters. As computations they are not faster than the known methods. The few statements not found in the sources read are named at the end of FORMULAS.md. They may be known.
+
+The thesis, the programs and the handwritten pages are in [prime-numbers](https://github.com/JamesAugustus/prime-numbers). Bow Draw has its own page, [bow-draw](https://github.com/JamesAugustus/bow-draw).
 
 License CC BY 4.0. Use it, keep the name.
