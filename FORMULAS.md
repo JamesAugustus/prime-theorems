@@ -110,7 +110,7 @@ y_(n+1) = 11_(x_(n+1))                                    (y_n ≥ 3)
 - `x_n`  the floor under it, y_n − 1
 - `z_(n+1)`  the plateau, half the gap to the next prime
 
-**(10)**  [T3b]  not found in the sources read, may be known. The classical counterpart is Wilson, the nearest relatives are the binomial criteria of Babbage and of Mann and Shanks
+**(10)**  [T3b]  not found in the sources read, may be known. The classical counterpart is Wilson, the nearest relatives are the binomial criteria of Babbage and of Mann and Shanks  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/09_cekirdek_bicimi_EN.png)
 
 ```
 χ(n) = [ n ∤ Π_(k=1)^(n−1) C(k, ⌊k/2⌋) ]
@@ -131,7 +131,7 @@ y_n = 1 + Σ_(k ≥ 1) [ Σ_(i=2)^(k) (1 − Gate(i)) < n ]
 - `Σ_(i=2)^(k) (1 − Gate(i))`  the number of primes up to k
 - `[ … < n ]`  1 while fewer than n primes are counted
 
-**(12)**  [T12]  known, trial division written as one closed formula, the Willans family
+**(12)**  [T12]  known, trial division written as one closed formula, the Willans family  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/05_sonraki_asal_kapali_EN.png)
 
 ```
 next(p) = p + 2 + 2 · Σ_(m=1)^(p−2) Π_(j=1)^(m) ( 1 − Π_(k=1)^(K_j) ⌈ ((p + 2j) mod (2k + 1)) / (2k + 1) ⌉ )
@@ -165,7 +165,7 @@ next(p) = p + min { δ ∈ ΔW_v(p),  δ > 0  |  Π_(q ∈ G_v, q ≤ √(p+δ))
 - `G_v`  the gears, the primes not in the wheel
 - `r_(q,0)`  the phase of gear q, read from p once, after that only δ is added
 
-**(15)**  [T11]  one unit for both machines was not found in the sources read, may be known. Gears and one detector go back to Lehmer's sieves
+**(15)**  [T11]  one unit for both machines was not found in the sources read, may be known. Gears and one detector go back to Lehmer's sieves  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/06_tek_sayac_iki_makine_EN.png)
 
 ```
 r_q ← a·r_q + d (mod q)
@@ -226,7 +226,7 @@ P_k(S_m) ≡ S_(m+k) (mod M_p)
 - `P_k`  k crank steps bundled in one polynomial of degree 2^k
 - `2^k`  all backward paths into zero, k steps deep
 
-**(20)**  [T13]  reading Pascal rows as digits is classical. The bound N(p) ≥ p + 2 was not found in the sources read, may be known
+**(20)**  [T13]  reading Pascal rows as digits is classical. The bound N(p) ≥ p + 2 was not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/07_eldesiz_pascal_EN.png)
 
 ```
 N(p) = max { n  |  C(n, ⌊n/2⌋) < M_p }
@@ -237,7 +237,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `base M_p`  Pascal rows written without carries
 - `N(p)`  the last row that still fits
 
-**(21)**  [T16]  known, Euler's divisor form (16) written as one closed counter
+**(21)**  [T16]  known, Euler's divisor form (16) written as one closed counter  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/03_phi11_EN.png)
 
 ```
 Φ₁₁(p) = Π_(k=1)^(K) ⌈ (M_p mod 11_(2kp)) / 11_(2kp) ⌉,    K = (2^p − 2)/(2p) − 1
@@ -248,7 +248,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `⌈ … ⌉`  0 if the gear divides M_p, 1 otherwise
 - `K`  stops one short, the next gear would be M_p itself. The number of terms grows like 2^p/(2p), this is a definition, not a fast test
 
-**(22)**  [T15]  known, the classical order of GIMPS (exponent sieve, trial factoring, Lucas–Lehmer) written as one formula. Today GIMPS also runs P−1 and tests with PRP
+**(22)**  [T15]  known, the classical order of GIMPS (exponent sieve, trial factoring, Lucas–Lehmer) written as one formula. Today GIMPS also runs P−1 and tests with PRP  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/08_sonraki_mersenne_ussu_EN.png)
 
 ```
 p_M,next = min { c = p + δ,  δ ∈ ΔW_v(p),  δ > 0  |  Γ₁(c) · Γ₂(c) · Γ₃(c) = 1 }
@@ -282,7 +282,7 @@ D(c) = { 11_(2kc) ≤ B  |  k ∈ {4j, 4j + (−c mod 4)},  k ≥ 1 }           
 
 ## 1-3-7
 
-**(24)**  [T17]  elementary
+**(24)**  [T17]  elementary  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_EN.png)
 
 ```
 M_p = h[7]^m  (octal)  =  (h + 1)·8^m − 1
@@ -294,7 +294,7 @@ h = 1 (m even),    h = 3 (m odd)            (p prime ≥ 5)
 - `(h + 1)·8^m − 1`  the same number in arithmetic
 - `m mod 2`  the head switches 1 ↔ 3 with the parity of m, so m alone carries p
 
-**(25)**  [T17]  elementary, written in 1-3-7
+**(25)**  [T17]  elementary, written in 1-3-7  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_EN.png)
 
 ```
 p > 3,  p and 11_(2p) prime   ⇒   M_p = 3[7]^m   and   M_(11_(2p)) = 3[7]^(11_(2m))
@@ -303,7 +303,7 @@ p > 3,  p and 11_(2p) prime   ⇒   M_p = 3[7]^m   and   M_(11_(2p)) = 3[7]^(11_
 - `11_(2p)`  the doubling gear, 2p + 1
 - `11_(2m)`  the sevens double the same way, and the head stays 3
 
-**(26)**  [T17]  classical, Euler, proof by Lagrange
+**(26)**  [T17]  classical, Euler, proof by Lagrange  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_EN.png)
 
 ```
 p > 3,  p and 11_(2p) prime
@@ -314,7 +314,7 @@ p ≡ 1 (mod 4)   ⇒   2^p ≡ −1 (mod 11_(2p))
 - `p ≡ 3 (mod 4)`  the doubling gear is at zero, M_p is composite
 - `p ≡ 1 (mod 4)`  the gear lands on −1 and lets p pass
 
-**(27)**  [T17]  classical, a Cunningham chain of the first kind, with m following the same rule
+**(27)**  [T17]  classical, a Cunningham chain of the first kind, with m following the same rule  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/04_ikiye_katlayan_disli_EN.png)
 
 ```
 p_(i+1) = 11_(2p_i)  all prime   ⇒   p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i (m_0 + 1) − 1
@@ -330,7 +330,7 @@ p_(i+1) = 11_(2p_i)  all prime   ⇒   p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i (
 
 Proof status of (28) … (31). The birth E(p, p) = 1 is in the thesis. That the arrow lands at n(p) is proved for p ≥ 7 with computer checked polynomial certificates, and directly for 2, 3, 5. That it lands only once is proved by hand and has not yet been read by an independent reader. (30) and (31) follow from (29) in one line. The full text is in [bow-draw](https://github.com/JamesAugustus/bow-draw), DOI 10.5281/zenodo.24451375.
 
-**(28)**  [Bow Draw]  not found in the sources read, may be known
+**(28)**  [Bow Draw]  not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/01_bow_draw_EN.png)
 
 ```
 E(n, p) = Σ_(k=1)^(n) v_p( C(k, ⌊k/2⌋) )
@@ -343,7 +343,7 @@ E(n, p) = n   ⇔   n = n(p)            (n ≥ 1,  p prime)
 - `E(p, p) = 1`  the prime is born at its own row with exactly 1
 - `E(n, p) = n`  the arrow, the carries catch up with the rows exactly once
 
-**(29)**  [Bow Draw]  not found in the sources read, may be known
+**(29)**  [Bow Draw]  not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/01_bow_draw_EN.png)
 
 ```
 n(p) = p³ + ( 4p² + (3 + ε)p + 3ε − 17 ) / 6,    ε = p mod 3            (p prime ≥ 5)
@@ -353,7 +353,7 @@ n(2) = 12,    n(3) = 33
 - `n(p)`  where the arrow of p lands, just past the cube
 - `ε`  1 or 2, the remainder of p by 3
 
-**(30)**  [Bow Draw]  not found in the sources read, may be known
+**(30)**  [Bow Draw]  not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/01_bow_draw_EN.png)
 
 ```
 p = ⌊ ∛n(p) ⌋            (p prime)
@@ -361,7 +361,7 @@ p = ⌊ ∛n(p) ⌋            (p prime)
 
 - `∛`  the way back from the arrow to the prime
 
-**(31)**  [Bow Draw]  not found in the sources read, may be known
+**(31)**  [Bow Draw]  not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/02_mersenne_oku_EN.png)
 
 ```
 n(M_p) = M_p³ + ( 2M_p² + 2M_p − 7 ) / 3
@@ -388,4 +388,4 @@ Known by name. (7) Eratosthenes, (11) Willans, (16) Fermat and Euler, (18) Lucas
 
 ---
 
-Statements, proofs and checks are in [THEOREMS.md](THEOREMS.md).
+Statements, proofs and checks are in [THEOREMS.md](THEOREMS.md). The cards linked above are kept in [prime-numbers/figures/cards](https://github.com/JamesAugustus/prime-numbers/tree/main/figures/cards).
