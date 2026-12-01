@@ -4,6 +4,8 @@ James Augustus · ORCID 0009-0002-7286-7730
 
 Statements on primes, gears and Mersenne numbers, one after another, ordered by how strongly each is supported.
 
+- [FORMULAS.md](FORMULAS.md), only the formulas, each term explained
+- [FORMULLER.md](FORMULLER.md), yalnız formüller, her terim açıklamalı
 - [THEOREMS.md](THEOREMS.md), English
 - [TEOREMLER.md](TEOREMLER.md), Türkçe
 
