@@ -248,7 +248,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `⌈ … ⌉`  0 if the gear divides M_p, 1 otherwise
 - `K`  stops one short, the next gear would be M_p itself. The number of terms grows like 2^p/(2p), this is a definition, not a fast test
 
-**(22)**  [T15]  known, the order of work of GIMPS (exponent sieve, trial factoring, Lucas–Lehmer) written as one formula
+**(22)**  [T15]  known, the steps of GIMPS in the same order (exponent sieve, trial factoring, Lucas–Lehmer), written as one formula
 
 ```
 p_M,next = min { c = p + δ,  δ ∈ ΔW_v(p),  δ > 0  |  Γ₁(c) · Γ₂(c) · Γ₃(c) = 1 }
@@ -322,7 +322,7 @@ p_(i+1) = 11_(2p_i)  all prime   ⇒   p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i (
 
 - `p_i`  the i-th member of the chain
 - `m_i`  its count of sevens
-- `⇒`  holds only while every step is prime. Every member after the first is ≡ 3 (mod 4) and is caught by the next (26)
+- `⇒`  holds only while every step is prime. Every member after the first is ≡ 3 (mod 4). A member is caught by the next one (26) when it is ≡ 3 (mod 4) and is not the last. In 89 → 179 → 359 → 719 → 1439 → 2879 the head 89 and the end 2879 are not caught
 
 ---
 

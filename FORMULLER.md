@@ -248,7 +248,7 @@ N(p) ≥ p + 2            (p ≥ 7)
 - `⌈ … ⌉`  dişli M_p'yi bölüyorsa 0, yoksa 1
 - `K`  bir eksik durur, sonraki dişli M_p'nin kendisi olurdu. Terim sayısı 2^p/(2p) gibi büyür, bu bir tanımdır, hızlı bir sınama değil
 
-**(22)**  [T15]  bilinen, GIMPS'in iş sırası (üs eleği, deneme çarpanı, Lucas–Lehmer), tek formül olarak
+**(22)**  [T15]  bilinen, GIMPS'in adımları, aynı sırayla (üs eleği, deneme çarpanı, Lucas–Lehmer), tek formül olarak
 
 ```
 p_M,sonraki = min { c = p + δ,  δ ∈ ΔW_v(p),  δ > 0  |  Γ₁(c) · Γ₂(c) · Γ₃(c) = 1 }
@@ -322,7 +322,7 @@ p_(i+1) = 11_(2p_i)  hepsi asal   ⇒   p_i = 2^i (p_0 + 1) − 1,    m_i = 2^i 
 
 - `p_i`  zincirin i'inci üyesi
 - `m_i`  onun 7 sayısı
-- `⇒`  yalnız her adım asal olduğu sürece geçerli. İlkinden sonraki her üye ≡ 3 (mod 4) ve bir sonrakine yakalanır (26)
+- `⇒`  yalnız her adım asal olduğu sürece geçerli. İlkinden sonraki her üye ≡ 3 (mod 4). Bir üye, ≡ 3 (mod 4) ise ve sonuncu değilse, bir sonraki üye tarafından yakalanır (26). 89 → 179 → 359 → 719 → 1439 → 2879 zincirinde baş 89 ve son 2879 yakalanmaz
 
 ---
 
