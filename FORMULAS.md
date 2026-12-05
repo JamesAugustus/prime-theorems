@@ -226,7 +226,7 @@ P_k(S_m) ≡ S_(m+k) (mod M_p)
 - `P_k`  k crank steps bundled in one polynomial of degree 2^k
 - `2^k`  all backward paths into zero, k steps deep
 
-**(20)**  [T13]  reading Pascal rows as digits is classical. The bound N(p) ≥ p + 2 was not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/EN/07_pascal_rows_without_carries.png)
+**(20)**  [T13]  reading Pascal rows as digits is classical. Reading a row in a base larger than its middle number is in Islam et al. ([Heliyon 8 (2022), e11651](https://doi.org/10.1016/j.heliyon.2022.e11651)). They fix the row and enlarge the base, here the base is fixed at 2^p − 1. The bound N(p) ≥ p + 2 was not found in the sources read, may be known  ·  [card](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/EN/07_pascal_rows_without_carries.png)
 
 ```
 N(p) = max { n  |  C(n, ⌊n/2⌋) < M_p }

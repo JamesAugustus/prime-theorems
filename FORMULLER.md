@@ -226,7 +226,7 @@ P_k(S_m) ≡ S_(m+k) (mod M_p)
 - `P_k`  2^k dereceli tek polinomda paketlenmiş k krank adımı
 - `2^k`  sıfıra giden bütün geri yollar, k adım derinlikte
 
-**(20)**  [T13]  Pascal satırlarını hane olarak okumak klasik. N(p) ≥ p + 2 sınırı okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/07_eldesiz_pascal.png)
+**(20)**  [T13]  Pascal satırlarını hane olarak okumak klasik. Satırı orta sayısından büyük bir tabanda okumak Islam ve arkadaşlarında var ([Heliyon 8 (2022), e11651](https://doi.org/10.1016/j.heliyon.2022.e11651)). Onlar satırı sabitleyip tabanı büyütür, burada taban 2^p − 1'de sabittir. N(p) ≥ p + 2 sınırı okunan kaynaklarda bulunmadı, bilinen olabilir  ·  [kart](https://github.com/JamesAugustus/prime-numbers/blob/main/figures/cards/TR/07_eldesiz_pascal.png)
 
 ```
 N(p) = max { n  |  C(n, ⌊n/2⌋) < M_p }
